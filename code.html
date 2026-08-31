@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Professional Portfolio - Audio Engineer</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#051424",
+                        "surface-container-high": "#1c2b3c",
+                        "on-primary": "#283044",
+                        "secondary-fixed-dim": "#4edea3",
+                        "error-container": "#93000a",
+                        "inverse-on-surface": "#233143",
+                        "tertiary-container": "#15181a",
+                        "secondary-fixed": "#6ffbbe",
+                        "primary-fixed": "#dae2fd",
+                        "on-secondary-fixed-variant": "#005236",
+                        "on-tertiary-fixed-variant": "#444749",
+                        "on-primary-fixed": "#131b2e",
+                        "primary-container": "#0f172a",
+                        "surface-bright": "#2c3a4c",
+                        "on-surface-variant": "#c6c6cd",
+                        "inverse-primary": "#565e74",
+                        "on-surface": "#d4e4fa",
+                        "secondary-container": "#00a572",
+                        "on-tertiary-fixed": "#191c1e",
+                        "surface-container-highest": "#273647",
+                        "on-tertiary-container": "#7e8183",
+                        "on-secondary-container": "#00311f",
+                        "outline-variant": "#45464d",
+                        "tertiary-fixed": "#e0e3e5",
+                        "on-secondary": "#003824",
+                        "background": "#051424",
+                        "on-secondary-fixed": "#002113",
+                        "surface-tint": "#bec6e0",
+                        "on-error": "#690005",
+                        "on-tertiary": "#2d3133",
+                        "surface-variant": "#273647",
+                        "surface-container": "#122131",
+                        "primary-fixed-dim": "#bec6e0",
+                        "surface-container-low": "#0d1c2d",
+                        "on-primary-fixed-variant": "#3f465c",
+                        "on-background": "#d4e4fa",
+                        "outline": "#909097",
+                        "tertiary": "#c4c7c9",
+                        "surface": "#051424",
+                        "inverse-surface": "#d4e4fa",
+                        "surface-container-lowest": "#010f1f",
+                        "primary": "#bec6e0",
+                        "tertiary-fixed-dim": "#c4c7c9",
+                        "error": "#ffb4ab",
+                        "on-error-container": "#ffdad6",
+                        "secondary": "#4edea3",
+                        "on-primary-container": "#798098"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "gutter": "24px",
+                        "stack-lg": "32px",
+                        "stack-md": "16px",
+                        "stack-sm": "8px",
+                        "container-max": "1200px",
+                        "section-gap": "128px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Inter"],
+                        "headline-xl": ["Inter"],
+                        "headline-xl-mobile": ["Inter"],
+                        "label-sm": ["Inter"],
+                        "headline-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-xl": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "800" }],
+                        "headline-xl-mobile": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "label-sm": ["12px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        /* Smooth scrolling */
+        html { scroll-behavior: smooth; }
+        
+        /* Typography utilities */
+        .font-body-lg { font-family: 'Inter', sans-serif; font-size: 18px; line-height: 1.6; font-weight: 400; }
+        .font-headline-xl { font-family: 'Inter', sans-serif; font-size: 64px; line-height: 1.1; letter-spacing: -0.04em; font-weight: 800; }
+        .font-headline-xl-mobile { font-family: 'Inter', sans-serif; font-size: 40px; line-height: 1.2; letter-spacing: -0.02em; font-weight: 800; }
+        .font-label-sm { font-family: 'Inter', sans-serif; font-size: 12px; line-height: 1; letter-spacing: 0.05em; font-weight: 600; text-transform: uppercase; }
+        .font-headline-lg { font-family: 'Inter', sans-serif; font-size: 32px; line-height: 1.2; font-weight: 700; }
+        .font-body-md { font-family: 'Inter', sans-serif; font-size: 16px; line-height: 1.6; font-weight: 400; }
+        .font-headline-md { font-family: 'Inter', sans-serif; font-size: 24px; line-height: 1.3; font-weight: 600; }
+        
+        /* Section styling */
+        section { scroll-margin-top: 5rem; }
+    </style>
+</head>
+<body class="bg-background text-on-surface antialiased font-body-lg selection:bg-secondary selection:text-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface/80 backdrop-blur-md border-b border-outline-variant/10">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-gutter h-16 hidden md:flex">
+<!-- Brand -->
+<a class="flex items-center gap-2 group" href="#">
+<span class="material-symbols-outlined text-secondary" style="font-variation-settings: 'FILL' 1;">terminal</span>
+<span class="font-headline-md text-on-surface group-hover:text-secondary transition-colors duration-300">PORTFOLIO</span>
+</a>
+<!-- Navigation -->
+<nav class="flex gap-8">
+<a class="font-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#about">Bio</a>
+<a class="font-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#work">Work</a>
+<a class="font-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#connect">Links</a>
+<a class="font-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-300" href="#contact">Contact</a>
+</nav>
+</div>
+</header>
+<!-- Main Content -->
+<main class="max-w-container-max mx-auto px-gutter pt-32 pb-section-gap">
+<!-- Hero Section -->
+<section class="mb-section-gap flex flex-col md:flex-row items-center gap-16 min-h-[716px]" id="home">
+<div class="flex-1 space-y-8">
+<h1 class="font-headline-xl-mobile md:font-headline-xl text-on-surface">
+                    Crafting precise, <br/>
+<span class="text-secondary">high-end interfaces</span>
+</h1>
+<p class="font-body-lg text-on-surface-variant max-w-2xl">
+                    Delivering modern corporate aesthetics with a focus on usability, conversion, and executive polish. Elevating digital products through rigorous design systems and meticulous attention to detail.
+                </p>
+<div class="flex gap-4 pt-4">
+<a class="inline-flex items-center gap-2 bg-secondary text-primary-container font-label-sm px-6 py-4 rounded hover:bg-secondary/90 transition-colors" href="#work">
+                        VIEW WORK
+                        <span class="material-symbols-outlined text-[16px]">arrow_downward</span>
+</a>
+<a class="inline-flex items-center gap-2 bg-transparent border border-outline-variant text-on-surface font-label-sm px-6 py-4 rounded hover:text-secondary hover:border-secondary transition-colors" href="#contact">
+                        LET'S TALK
+                    </a>
+</div>
+</div>
+<div class="flex-1 w-full flex justify-end">
+<!-- Placeholder for Hero Image, using an abstract representation since specific data variables were empty -->
+<div class="relative w-full max-w-md aspect-[4/5] rounded bg-surface-container-high border border-outline-variant/30 overflow-hidden group">
+<img alt="Colorful Alaska Landscape" class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATzHlEhu9PGGtR-7vp1g-3mH6M-b5uz8h7uJYWskn_4vFZbk93H7USLXXSp9Qb3lXESXBrMyA5n3LSgEcMboZx6qGXn-zTFSn0TkxvNweXpBwSi1W_rtmDX76SQQsm9rI_UvFSl4HEiQIgytCwPl6V2E2zM1wI2hqVknO6PPzgjET7OhhSxCyCavkarEwvmjPdQOON-BKXpe1dAe1b4hvLhnOZq5NfXAvtPyQUUkWKGtiMMhEtLuuhYVLHM8BEsBcf"/>
+<div class="absolute inset-0 border border-secondary/20 m-4 rounded pointer-events-none"></div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="mb-section-gap" id="about">
+<div class="flex items-baseline gap-4 mb-12">
+<span class="font-headline-lg text-secondary">01.</span>
+<h2 class="font-headline-lg text-on-surface w-full flex items-center gap-6">The Intersection of Pedagogy and Performance <span class="flex-grow h-px bg-outline-variant/30"></span></h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+<div class="space-y-6 font-body-lg text-on-surface-variant"><p>I am a practitioner-educator and audio system architect with over 10 years of experience. By balancing freelance engineering for high-stakes environments like Disney and Universal with an instructional role at Full Sail University, I maintain a feedback loop between cutting-edge industry shifts and foundational theory.</p><p>I specialize in front-of-house mixing, RF coordination, and system optimization, bridging the gap between legacy analog workflows and modern Audio-over-IP (AoIP) systems.</p></div>
+<div>
+<h3 class="font-label-sm text-on-surface mb-6">CORE COMPETENCIES</h3>
+<div class="flex flex-wrap gap-3"><span class="px-4 py-2 bg-surface-container border border-outline-variant/50 rounded-full font-label-sm text-on-surface-variant">FOH/Monitor Mixing</span><span class="px-4 py-2 bg-surface-container border border-outline-variant/50 rounded-full font-label-sm text-on-surface-variant">Smaart Optimization</span><span class="px-4 py-2 bg-surface-container border border-outline-variant/50 rounded-full font-label-sm text-on-surface-variant">RF Coordination</span><span class="px-4 py-2 bg-surface-container border border-outline-variant/50 rounded-full font-label-sm text-on-surface-variant">Dante Levels 1-3</span><span class="px-4 py-2 bg-surface-container border border-outline-variant/50 rounded-full font-label-sm text-on-surface-variant">L-Acoustics System Fundamentals</span><span class="px-4 py-2 bg-surface-container border border-outline-variant/50 rounded-full font-label-sm text-on-surface-variant">Digital Consoles (Yamaha, DiGiCo, Avid)</span></div>
+</div>
+</div>
+</section>
+<!-- Selected Works Section -->
+<section class="mb-section-gap" id="work">
+<div class="flex items-baseline gap-4 mb-12">
+<span class="font-headline-lg text-secondary">02.</span>
+<h2 class="font-headline-lg text-on-surface w-full flex items-center gap-6">
+                    Selected Works
+                    <span class="flex-grow h-px bg-outline-variant/30"></span>
+</h2>
+</div>
+<div class="flex flex-col border-t border-outline-variant/30">
+<!-- Project Item -->
+<article class="group border-b border-outline-variant/30 py-8 grid grid-cols-1 md:grid-cols-12 gap-8 hover:bg-surface-container/30 transition-colors"><div class="md:col-span-3 flex flex-col justify-between"><span class="font-label-sm text-secondary">TECHNICAL EDUCATION</span><span class="font-body-md text-on-surface-variant mt-2 md:mt-0">2015 - PRESENT</span></div><div class="md:col-span-6 space-y-4"><h3 class="font-headline-md text-on-surface group-hover:text-secondary transition-colors">Full Sail University - Audio Instructor</h3><p class="font-body-md text-on-surface-variant">Teaching signal flow, digital console operation, and networking protocols.</p></div><div class="md:col-span-3 flex md:justify-end items-start md:items-center pt-2 md:pt-0"><a class="inline-flex items-center gap-2 font-label-sm text-on-surface hover:text-secondary group-hover:text-secondary transition-colors relative after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-0 after:h-px after:bg-secondary after:transition-all after:duration-300 hover:after:w-full" href="#">VIEW CASE STUDY <span class="material-symbols-outlined text-[18px]">arrow_forward</span></a></div></article>
+<!-- Project Item -->
+<article class="group border-b border-outline-variant/30 py-8 grid grid-cols-1 md:grid-cols-12 gap-8 hover:bg-surface-container/30 transition-colors"><div class="md:col-span-3 flex flex-col justify-between"><span class="font-label-sm text-secondary">LIVE PRODUCTION</span><span class="font-body-md text-on-surface-variant mt-2 md:mt-0">2015 - PRESENT</span></div><div class="md:col-span-6 space-y-4"><h3 class="font-headline-md text-on-surface group-hover:text-secondary transition-colors">Freelance FOH/Monitor Engineer</h3><p class="font-body-md text-on-surface-variant">Engineering stability for major theme parks and corporate large-scale productions.</p></div><div class="md:col-span-3 flex md:justify-end items-start md:items-center pt-2 md:pt-0"><a class="inline-flex items-center gap-2 font-label-sm text-on-surface hover:text-secondary group-hover:text-secondary transition-colors relative after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-0 after:h-px after:bg-secondary after:transition-all after:duration-300 hover:after:w-full" href="#">VIEW CASE STUDY <span class="material-symbols-outlined text-[18px]">arrow_forward</span></a></div></article>
+<!-- Project Item -->
+<article class="group border-b border-outline-variant/30 py-8 grid grid-cols-1 md:grid-cols-12 gap-8 hover:bg-surface-container/30 transition-colors"><div class="md:col-span-3 flex flex-col justify-between"><span class="font-label-sm text-secondary">SYSTEM DESIGN</span><span class="font-body-md text-on-surface-variant mt-2 md:mt-0">ONGOING</span></div><div class="md:col-span-6 space-y-4"><h3 class="font-headline-md text-on-surface group-hover:text-secondary transition-colors">System Architecture &amp; Optimization</h3><p class="font-body-md text-on-surface-variant">Utilizing Rational Acoustics Smaart and Dante Level 3 certification to design and optimize complex immersive audio ecosystems.</p></div><div class="md:col-span-3 flex md:justify-end items-start md:items-center pt-2 md:pt-0"><a class="inline-flex items-center gap-2 font-label-sm text-on-surface hover:text-secondary group-hover:text-secondary transition-colors relative after:content-[''] after:absolute after:-bottom-1 after:left-0 after:w-0 after:h-px after:bg-secondary after:transition-all after:duration-300 hover:after:w-full" href="#">VIEW CASE STUDY <span class="material-symbols-outlined text-[18px]">arrow_forward</span></a></div></article>
+</div>
+</section>
+<!-- Connect Section -->
+<section class="mb-section-gap" id="connect">
+<div class="flex items-baseline gap-4 mb-12">
+<span class="font-headline-lg text-secondary">03.</span>
+<h2 class="font-headline-lg text-on-surface w-full flex items-center gap-6">
+                    Connect
+                    <span class="flex-grow h-px bg-outline-variant/30"></span>
+</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<a class="group flex flex-col items-center justify-center p-12 bg-surface-container border border-outline-variant/30 rounded hover:border-secondary transition-colors relative overflow-hidden" href="#">
+<div class="absolute inset-0 bg-secondary/5 translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-out"></div>
+<span class="material-symbols-outlined text-4xl mb-4 text-on-surface group-hover:text-secondary transition-colors relative z-10" style="font-variation-settings: 'FILL' 1;">work</span>
+<span class="font-label-sm text-on-surface relative z-10">LINKEDIN</span>
+</a>
+<a class="group flex flex-col items-center justify-center p-12 bg-surface-container border border-outline-variant/30 rounded hover:border-secondary transition-colors relative overflow-hidden" href="#">
+<div class="absolute inset-0 bg-secondary/5 translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-out"></div>
+<span class="material-symbols-outlined text-4xl mb-4 text-on-surface group-hover:text-secondary transition-colors relative z-10" style="font-variation-settings: 'FILL' 1;">headset</span>
+<span class="font-label-sm text-on-surface relative z-10">SOUNDCLOUD</span>
+</a>
+<a class="group flex flex-col items-center justify-center p-12 bg-surface-container border border-outline-variant/30 rounded hover:border-secondary transition-colors relative overflow-hidden" href="#">
+<div class="absolute inset-0 bg-secondary/5 translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-out"></div>
+<span class="material-symbols-outlined text-4xl mb-4 text-on-surface group-hover:text-secondary transition-colors relative z-10">description</span>
+<span class="font-label-sm text-on-surface relative z-10">DOWNLOAD RESUME</span>
+</a>
+</div>
+</section>
+<!-- Contact Section -->
+<section id="contact">
+<div class="flex items-baseline gap-4 mb-12">
+<span class="font-headline-lg text-secondary">04.</span>
+<h2 class="font-headline-lg text-on-surface w-full flex items-center gap-6">
+                    Get in Touch
+                    <span class="flex-grow h-px bg-outline-variant/30"></span>
+</h2>
+</div>
+<div class="max-w-2xl">
+<p class="font-body-lg text-on-surface-variant mb-8">
+                    Currently available for freelance opportunities and full-time roles. Whether you have a question or just want to say hi, I'll try my best to get back to you!
+                </p>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-sm text-on-surface-variant block" for="name">NAME</label>
+<input class="w-full bg-surface-container-high border border-outline-variant/50 rounded p-4 font-body-md text-on-surface focus:border-secondary focus:ring-0 focus:outline-none transition-colors" id="name" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-on-surface-variant block" for="email">EMAIL</label>
+<input class="w-full bg-surface-container-high border border-outline-variant/50 rounded p-4 font-body-md text-on-surface focus:border-secondary focus:ring-0 focus:outline-none transition-colors" id="email" placeholder="john@example.com" type="email"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-on-surface-variant block" for="message">MESSAGE</label>
+<textarea class="w-full bg-surface-container-high border border-outline-variant/50 rounded p-4 font-body-md text-on-surface focus:border-secondary focus:ring-0 focus:outline-none transition-colors resize-none" id="message" placeholder="Hello, I'd like to discuss..." rows="5"></textarea>
+</div>
+<button class="bg-secondary text-primary-container font-label-sm px-8 py-4 rounded hover:bg-secondary/90 transition-colors" type="submit">
+                        SEND MESSAGE
+                    </button>
+</form>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 w-full z-50 block md:hidden bg-surface-container shadow-lg border-t border-outline-variant/10">
+<div class="flex justify-around items-center px-4 py-3">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-secondary hover:bg-surface-variant/50 rounded-xl px-3 py-1 transition-all active:scale-90" href="#about">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-label-sm text-[10px]">Bio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-secondary hover:bg-surface-variant/50 rounded-xl px-3 py-1 transition-all active:scale-90" href="#work">
+<span class="material-symbols-outlined mb-1">work</span>
+<span class="font-label-sm text-[10px]">Work</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-secondary hover:bg-surface-variant/50 rounded-xl px-3 py-1 transition-all active:scale-90" href="#connect">
+<span class="material-symbols-outlined mb-1">link</span>
+<span class="font-label-sm text-[10px]">Links</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-secondary hover:bg-surface-variant/50 rounded-xl px-3 py-1 transition-all active:scale-90" href="#contact">
+<span class="material-symbols-outlined mb-1">mail</span>
+<span class="font-label-sm text-[10px]">Contact</span>
+</a>
+</div>
+</nav>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest py-stack-lg border-t border-outline-variant/20 mb-16 md:mb-0">
+<div class="max-w-container-max mx-auto px-gutter flex flex-col md:flex-row justify-between items-center gap-stack-md">
+<div class="text-on-surface font-bold font-body-md">
+                © 2024 Professional Portfolio. All rights reserved.
+            </div>
+<div class="flex gap-6">
+<a class="font-body-md text-on-surface-variant hover:text-secondary hover:underline transition-all opacity-80 hover:opacity-100" href="#">LinkedIn</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary hover:underline transition-all opacity-80 hover:opacity-100" href="#">GitHub</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary hover:underline transition-all opacity-80 hover:opacity-100" href="#">Twitter</a>
+<a class="font-body-md text-on-surface-variant hover:text-secondary hover:underline transition-all opacity-80 hover:opacity-100" href="#">Dribbble</a>
+</div>
+</div>
+</footer>
+<!-- Active Navigation Logic Script -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const sections = document.querySelectorAll('section');
+            const navLinksDesktop = document.querySelectorAll('header nav a');
+            const navLinksMobile = document.querySelectorAll('.fixed.bottom-0.block a');
+
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.5
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const id = entry.target.getAttribute('id');
+                        
+                        // Update Desktop Nav
+                        navLinksDesktop.forEach(link => {
+                            link.classList.remove('text-secondary', 'font-bold', 'border-b-2', 'border-secondary', 'pb-1');
+                            link.classList.add('text-on-surface-variant', 'font-medium');
+                            if (link.getAttribute('href') === `#${id}`) {
+                                link.classList.add('text-secondary', 'font-bold', 'border-b-2', 'border-secondary', 'pb-1');
+                                link.classList.remove('text-on-surface-variant', 'font-medium');
+                            }
+                        });
+
+                        // Update Mobile Nav
+                        navLinksMobile.forEach(link => {
+                            link.classList.remove('text-secondary', 'bg-secondary-container/20');
+                            link.classList.add('text-on-surface-variant');
+                            if (link.getAttribute('href') === `#${id}`) {
+                                link.classList.add('text-secondary', 'bg-secondary-container/20');
+                                link.classList.remove('text-on-surface-variant');
+                            }
+                        });
+                    }
+                });
+            }, observerOptions);
+
+            sections.forEach(section => observer.observe(section));
+        });
+    </script>
+</body></html>
